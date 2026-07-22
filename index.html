@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Roulette</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Text Roulette</h1>
+
+    <div class="layout">
+      <section class="editor-pane">
+        <label for="entries">Enter your options (one per line)</label>
+        <textarea id="entries" placeholder="Pizza&#10;Sushi&#10;Tacos&#10;Burgers&#10;Salad"></textarea>
+        <div class="editor-actions">
+          <span id="count" class="count">0 options</span>
+          <button id="apply" class="secondary-btn">Update Wheel</button>
+        </div>
+      </section>
+
+      <section class="wheel-pane">
+        <div class="wheel-wrap">
+          <div class="pointer"></div>
+          <canvas id="wheel" width="520" height="520"></canvas>
+          <button id="spin" class="spin-btn" aria-label="Spin the wheel">
+            <span>SPIN</span>
+          </button>
+        </div>
+        <div id="result" class="result" aria-live="polite"></div>
+      </section>
+    </div>
+  </div>
+
+  <div id="confetti-layer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
